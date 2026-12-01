@@ -464,3 +464,8 @@ nav ul li a {
     line-height: 1.45;
     color: #242420;
 }
+.editorial-footer {
+    margin-top: 80px;
+    padding: 16px 24px;
+    width: auto;
+}
