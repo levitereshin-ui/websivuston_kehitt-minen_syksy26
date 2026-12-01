@@ -497,8 +497,14 @@ nav ul li a {
 .site-nav-links a.active {
     color: #242420;
 }
+body {
+display: flex;
+flex-direction: column;
+min-height: 100vh;
+}
 .editorial-footer {
-    margin-top: 80px;
-    padding: 16px 24px;
-    width: auto;
+  margin-top: auto;
+  padding: 16px 24px;
+  width: 100%;
+  box-sizing: border-box;
 }
