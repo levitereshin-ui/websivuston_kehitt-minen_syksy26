@@ -280,16 +280,18 @@ nav ul li a {
     }
     body {
     background-color: #f3f2ed;
+    background-image: radial-gradient(#d8d6cc 1px, transparent 1px);
+    background-size: 24px 24px;
     color: #242420;
     margin: 0;
-}
-
-.hero-section {
+    }
+    .hero-section {
     background-color: #f3f2ed;
     background-image: radial-gradient(#d8d6cc 1px, transparent 1px);
     background-size: 24px 24px;
-}
+    color: #242420;
 
+}
 .meta-row,
 .card-tag {
     font-size: 0.78rem;
